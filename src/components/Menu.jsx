@@ -12,7 +12,7 @@ export function Menu({ addToCart }) {
 
   return (
     <section id="menu">
-      <h2>Menu</h2>
+      
 
       <div className="menu-controls">
         <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
